@@ -1,0 +1,25 @@
+<html>
+    <head>
+        <title>Functions</title>
+    </head>
+
+    <body >
+        <center>
+            <button onclick="bulbTurnOff()">Turn OFF</button>
+
+            <img src="bulb_off.jpg" alt="" id="bulb">
+
+            <button onclick="bulbTurnOn()">Turn ON</button>
+        </center>
+
+        <script>
+            function bulbTurnOn(){
+                document.getElementById('bulb').src = "bulb_on.jpg"
+            }
+
+            function bulbTurnOff(){
+                document.getElementById('bulb').src = "bulb_off.jpg"
+            }
+        </script>
+    </body>
+</html>
